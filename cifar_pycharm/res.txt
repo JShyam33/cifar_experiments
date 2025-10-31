@@ -1,0 +1,14 @@
+Light NN
+    with teacher
+        with Fisher vector encoding * 0.6 + orig * 0.4   : 62.19% accuracy
+        with Fisher vector encoding and image upscaling  * 0.6 + orig * 0.4  : 62.15% accuracy 56,88
+        Only Fisher vector encoding :  accuracy
+        Fisher with Fourier encoding :  60.97 accuracy
+        Only Fourier encoding :  60.36 accuracy
+
+    without teacher
+        with Fisher vector encoding * 0.6 + orig * 0.4   : 61.97% accuracy
+        with Fisher vector encoding and image upscaling  * 0.6 + orig * 0.4  : 37.67 accuracy
+        Only Fisher vector encoding : 11.97 accuracy
+        Fisher with Fourier encoding :  60.97 accuracy
+        Only Fourier encoding :  52.19 accuracy
